@@ -8,5 +8,5 @@ class Config:
     API_KEY = os.getenv("OPENAI_API_KEY")
     MODEL = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
 
-    MAX_ITERATIONS = 10
+    MAX_ITERATIONS = 15
     MAX_OUTPUT_TOKENS = 2048

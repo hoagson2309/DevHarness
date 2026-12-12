@@ -7,7 +7,7 @@ def main():
     provider = OpenAIProvider()
     agent = Agent(provider)
 
-    print("DevHarness v0.1")
+    print("DevHarness v0.5")
     print("Type 'exit' to quit.\n")
 
     while True:
