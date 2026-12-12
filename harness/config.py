@@ -9,4 +9,4 @@ class Config:
     MODEL = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
 
     MAX_ITERATIONS = 15
-    MAX_OUTPUT_TOKENS = 2048
+    MAX_OUTPUT_TOKENS = 4096
