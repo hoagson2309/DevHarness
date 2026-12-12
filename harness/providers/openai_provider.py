@@ -11,7 +11,7 @@ class OpenAIProvider:
             api_key="ollama"
         )
 
-        self.model = "qwen3:4b"
+        self.model = "devharness-model"
 
     def generate(self, messages, tools=None):
         return self.client.responses.create(
