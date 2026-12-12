@@ -3,6 +3,10 @@ from dataclasses import dataclass
 from typing import Callable
 
 from harness.tools.filesystem import (
+    run_python,
+    run_tests,
+    compile_cpp,
+    run_binary,
     read_file,
     list_files,
     search_code,
@@ -130,5 +134,60 @@ def create_default_registry() -> ToolRegistry:
             },
         )
     )
+    
+    registry.register(
+        Tool(
+            name="run_python",
+            description=(
+                "Execute a Python script inside "
+                "an isolated Docker container."
+            ),
+            function=run_python,
+            parameters={
+                "path": {"type": "string"}
+            },
+        )
+    )
+
+    registry.register(
+        Tool(
+            name="run_tests",
+            description=(
+                "Run all pytest tests in the workspace "
+                "and return test results."
+            ),
+            function=run_tests,
+            parameters={},
+        )
+    )
+
+    registry.register(
+        Tool(
+            name="compile_cpp",
+            description=(
+                "Compile a C or C++ source file "
+                "and return compiler diagnostics."
+            ),
+            function=compile_cpp,
+            parameters={
+                "path": {"type": "string"}
+            },
+        )
+    )
+
+    registry.register(
+        Tool(
+            name="run_binary",
+            description=(
+                "Compile and execute a C/C++ program "
+                "inside an isolated container."
+            ),
+            function=run_binary,
+            parameters={
+                "path": {"type": "string"}
+            },
+        )
+    )
+
 
     return registry
