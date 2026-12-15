@@ -8,7 +8,7 @@ class OpenAIProvider:
         self.client = OpenAI(
             base_url="http://localhost:11434/v1/",
             api_key="ollama",
-            timeout=300.0,
+            timeout=600.0,
             max_retries=0,
         )
 
