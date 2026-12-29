@@ -19,3 +19,16 @@ class Config:
     RETRY_BASE_DELAY = 2
 
     MAX_CONTEXT_CHARS = 32_000
+    
+    
+    EMBEDDING_MODEL = "nomic-embed-text"
+    OLLAMA_URL = "http://localhost:11434"
+
+    MEMORY_TOP_K = 3
+    MEMORY_MIN_SIMILARITY = 0.45
+
+    MAX_INDEX_FILES = 100
+    CODE_CHUNK_SIZE = 1500
+    CODE_CHUNK_OVERLAP = 200
+
+    CONTEXT_KEEP_RECENT = 6
